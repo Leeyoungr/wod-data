@@ -1,0 +1,204 @@
+[
+  {
+    "id": 1,
+    "name": "Fran",
+    "category": "Girls",
+    "type": "FOR_TIME",
+    "summary": "21-15-9 reps for time",
+    "lines": [
+      "Thruster 43/29kg (95/65lb)",
+      "Pull-up"
+    ],
+    "movementIds": [
+      1,
+      2
+    ],
+    "description": "가장 유명한 벤치마크 와드. 스러스터와 풀업을 21-15-9개씩 쉬지 않고 이어 가는 짧고 강한 스프린트형 와드."
+  },
+  {
+    "id": 2,
+    "name": "Grace",
+    "category": "Girls",
+    "type": "FOR_TIME",
+    "summary": "30 reps for time",
+    "lines": [
+      "Clean and Jerk 61/43kg (135/95lb)"
+    ],
+    "movementIds": [
+      3
+    ],
+    "description": "클린 앤 저크 30개를 최대한 빨리. 한 개씩 떨어뜨리며 리듬을 유지하는 게 핵심."
+  },
+  {
+    "id": 3,
+    "name": "Isabel",
+    "category": "Girls",
+    "type": "FOR_TIME",
+    "summary": "30 reps for time",
+    "lines": [
+      "Snatch 61/43kg (135/95lb)"
+    ],
+    "movementIds": [
+      4
+    ],
+    "description": "스내치 30개를 최대한 빨리. Grace의 스내치 버전."
+  },
+  {
+    "id": 4,
+    "name": "Diane",
+    "category": "Girls",
+    "type": "FOR_TIME",
+    "summary": "21-15-9 reps for time",
+    "lines": [
+      "Deadlift 102/70kg (225/155lb)",
+      "Handstand Push-up"
+    ],
+    "movementIds": [
+      5,
+      6
+    ],
+    "description": "무거운 데드리프트와 핸드스탠드 푸시업을 번갈아 하는 와드. 상·하체를 모두 쓴다."
+  },
+  {
+    "id": 5,
+    "name": "Helen",
+    "category": "Girls",
+    "type": "FOR_TIME",
+    "summary": "3 rounds for time",
+    "lines": [
+      "Run 400m",
+      "Kettlebell Swing 21 (24/16kg)",
+      "Pull-up 12"
+    ],
+    "movementIds": [
+      7,
+      8,
+      2
+    ],
+    "description": "달리기, 케틀벨 스윙, 풀업을 3라운드. 달리기 구간에서 숨을 고르는 페이스 조절이 중요."
+  },
+  {
+    "id": 6,
+    "name": "Karen",
+    "category": "Girls",
+    "type": "FOR_TIME",
+    "summary": "For time",
+    "lines": [
+      "Wall Ball 150 (9/6kg)"
+    ],
+    "movementIds": [
+      11
+    ],
+    "description": "월볼 150개를 최대한 빨리. 세트를 미리 나눠 두는 전략이 기록을 좌우한다."
+  },
+  {
+    "id": 7,
+    "name": "Annie",
+    "category": "Girls",
+    "type": "FOR_TIME",
+    "summary": "50-40-30-20-10 reps for time",
+    "lines": [
+      "Double-under",
+      "Sit-up"
+    ],
+    "movementIds": [
+      12,
+      13
+    ],
+    "description": "더블언더와 싯업을 50-40-30-20-10개씩. 줄넘기 실력이 기록에 바로 드러난다."
+  },
+  {
+    "id": 8,
+    "name": "Jackie",
+    "category": "Girls",
+    "type": "FOR_TIME",
+    "summary": "For time",
+    "lines": [
+      "Row 1000m",
+      "Thruster 50 (20/15kg)",
+      "Pull-up 30"
+    ],
+    "movementIds": [
+      17,
+      1,
+      2
+    ],
+    "description": "로잉 1000m 뒤 가벼운 스러스터 50개와 풀업 30개. 로잉에서 너무 힘을 빼지 않는 게 요령."
+  },
+  {
+    "id": 9,
+    "name": "Cindy",
+    "category": "Girls",
+    "type": "AMRAP",
+    "summary": "AMRAP 20분",
+    "lines": [
+      "Pull-up 5",
+      "Push-up 10",
+      "Air Squat 15"
+    ],
+    "movementIds": [
+      2,
+      9,
+      10
+    ],
+    "description": "20분 동안 최대한 많은 라운드. 맨몸 동작이라 누구나 할 수 있고 페이스 조절이 핵심."
+  },
+  {
+    "id": 10,
+    "name": "Mary",
+    "category": "Girls",
+    "type": "AMRAP",
+    "summary": "AMRAP 20분",
+    "lines": [
+      "Handstand Push-up 5",
+      "Pistol 10 (번갈아)",
+      "Pull-up 15"
+    ],
+    "movementIds": [
+      6,
+      14,
+      2
+    ],
+    "description": "Cindy의 고난도 버전. 체조 기술이 필요한 동작으로 구성된다."
+  },
+  {
+    "id": 11,
+    "name": "Murph",
+    "category": "Hero",
+    "type": "FOR_TIME",
+    "summary": "For time (조끼 9/6kg)",
+    "lines": [
+      "Run 1.6km (1 mile)",
+      "Pull-up 100",
+      "Push-up 200",
+      "Air Squat 300",
+      "Run 1.6km (1 mile)"
+    ],
+    "movementIds": [
+      7,
+      2,
+      9,
+      10
+    ],
+    "description": "대표적인 히어로 와드. 가운데 풀업·푸시업·스쿼트는 원하는 대로 나눠서 해도 된다(예: 5-10-15 × 20라운드)."
+  },
+  {
+    "id": 12,
+    "name": "DT",
+    "category": "Hero",
+    "type": "FOR_TIME",
+    "summary": "5 rounds for time",
+    "lines": [
+      "Deadlift 12",
+      "Hang Power Clean 9",
+      "Push Jerk 6",
+      "바벨 70/47kg (155/105lb)"
+    ],
+    "movementIds": [
+      5,
+      15,
+      16
+    ],
+    "description": "바벨 하나로 데드리프트, 행 파워 클린, 푸시 저크를 5라운드. 바벨을 내려놓지 않고 이어 가는 게 관건."
+  }
+]

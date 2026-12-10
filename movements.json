@@ -1,0 +1,201 @@
+[
+  {
+    "id": 1,
+    "name": "쓰러스터",
+    "englishName": "Thruster",
+    "abbr": "",
+    "category": "역도",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/thruster.jpg",
+    "description": "프론트 랙 자세에서 풀 스쿼트로 앉았다가, 일어나는 힘을 이용해 바벨을 머리 위로 한 번에 밀어 올리는 동작.",
+    "points": [
+      "바벨은 쇄골 위에 얹고 팔꿈치를 앞으로",
+      "무릎과 엉덩이가 다 펴지는 순간 바벨을 밀기",
+      "머리 위에서 팔꿈치를 완전히 펴야 1개"
+    ],
+    "scaling": "무게를 낮추거나 덤벨·빈 봉으로 대체"
+  },
+  {
+    "id": 2,
+    "name": "풀업",
+    "englishName": "Pull-up",
+    "abbr": "",
+    "category": "체조",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/pull_up.jpg",
+    "description": "철봉에 매달려 턱이 봉 위로 올라갈 때까지 몸을 끌어올리는 동작. 와드에서는 키핑 풀업을 많이 쓴다.",
+    "points": ["매번 팔을 끝까지 펴고 시작", "턱이 봉 위로 넘어가야 1개", "키핑은 어깨를 먼저 익힌 뒤에"],
+    "scaling": "밴드 풀업, 점핑 풀업, 링 로우"
+  },
+  {
+    "id": 3,
+    "name": "클린 앤 저크",
+    "englishName": "Clean and Jerk",
+    "abbr": "C&J",
+    "category": "역도",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/clean_and_jerk.jpg",
+    "description": "바닥의 바벨을 어깨(프론트 랙)로 받아 일어선 뒤(클린), 다리 반동으로 머리 위로 올리는(저크) 두 단계 동작.",
+    "points": [
+      "바벨을 몸에 붙여 끌어올리기",
+      "클린 후 완전히 일어선 다음 저크",
+      "머리 위에서 팔·엉덩이·무릎이 다 펴져야 1개"
+    ],
+    "scaling": "무게를 낮추거나 파워 클린 + 푸시 프레스로 대체"
+  },
+  {
+    "id": 4,
+    "name": "스내치",
+    "englishName": "Snatch",
+    "abbr": "",
+    "category": "역도",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/snatch.jpg",
+    "description": "넓게 잡은 바벨을 바닥에서 머리 위까지 한 번에 들어 올리는 동작.",
+    "points": [
+      "바벨은 몸 가까이",
+      "엉덩이를 끝까지 편 다음 바 밑으로 빠르게 들어가기",
+      "머리 위에서 안정적으로 멈춰야 1개"
+    ],
+    "scaling": "무게를 낮추거나 파워 스내치, 행 스내치, 덤벨 스내치로 대체"
+  },
+  {
+    "id": 5,
+    "name": "데드리프트",
+    "englishName": "Deadlift",
+    "abbr": "DL",
+    "category": "역도",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/deadlift.jpg",
+    "description": "바닥의 바벨을 허리를 곧게 편 채로 엉덩이와 무릎을 펴며 들어 올리는 동작.",
+    "points": ["허리는 중립, 등이 굽지 않게", "바벨은 정강이에 붙여서", "위에서 엉덩이와 무릎을 다 펴야 1개"],
+    "scaling": "무게를 낮추기"
+  },
+  {
+    "id": 6,
+    "name": "핸드스탠드 푸시업",
+    "englishName": "Handstand Push-up",
+    "abbr": "HSPU",
+    "category": "체조",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/hspu.jpg",
+    "description": "벽에 기대 물구나무를 선 자세에서 머리를 바닥까지 내렸다가 팔을 펴며 밀어 올리는 동작.",
+    "points": ["손은 어깨너비보다 조금 넓게", "머리가 바닥(매트)에 닿은 뒤 밀기", "팔꿈치가 다 펴져야 1개"],
+    "scaling": "매트를 쌓아 내려가는 깊이 줄이기, 박스 파이크 푸시업, 파이크 푸시업"
+  },
+  {
+    "id": 7,
+    "name": "달리기",
+    "englishName": "Run",
+    "abbr": "",
+    "category": "유산소",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/run.jpg",
+    "description": "정해진 거리를 달리는 동작. 와드에서는 보통 400m, 800m, 1.6km(1마일) 단위.",
+    "points": ["처음부터 전력 질주하지 않기", "달리면서 호흡을 다시 고르기"],
+    "scaling": "거리 줄이기, 로잉이나 바이크로 대체(로잉 400m ≈ 달리기 400m)"
+  },
+  {
+    "id": 8,
+    "name": "케틀벨 스윙",
+    "englishName": "Kettlebell Swing",
+    "abbr": "KBS",
+    "category": "기구",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/kb_swing.jpg",
+    "description": "다리 사이로 내린 케틀벨을 엉덩이를 힘 있게 펴는 반동으로 머리 위까지 흔들어 올리는 동작(아메리칸 스윙).",
+    "points": ["팔이 아니라 엉덩이 힘으로 올리기", "허리는 곧게", "머리 위에서 케틀벨 바닥이 하늘을 향하면 1개"],
+    "scaling": "무게를 낮추거나 눈높이까지만 올리는 러시안 스윙"
+  },
+  {
+    "id": 9,
+    "name": "푸시업",
+    "englishName": "Push-up",
+    "abbr": "",
+    "category": "체조",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/push_up.jpg",
+    "description": "엎드린 자세에서 가슴이 바닥에 닿을 때까지 내려갔다가 팔을 펴며 올라오는 동작.",
+    "points": ["몸통을 일자로 유지", "가슴이 바닥에 닿게 내려가기", "팔꿈치가 다 펴져야 1개"],
+    "scaling": "무릎 대고 푸시업, 박스나 벽에 손 짚고 하기"
+  },
+  {
+    "id": 10,
+    "name": "에어 스쿼트",
+    "englishName": "Air Squat",
+    "abbr": "",
+    "category": "체조",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/air_squat.jpg",
+    "description": "맨몸으로 엉덩이가 무릎보다 낮아질 때까지 앉았다가 일어나는 동작.",
+    "points": ["발뒤꿈치를 바닥에 붙인 채로", "엉덩이가 무릎보다 아래까지", "위에서 엉덩이와 무릎이 다 펴져야 1개"],
+    "scaling": "박스에 앉았다 일어나기, 횟수 줄이기"
+  },
+  {
+    "id": 11,
+    "name": "월볼",
+    "englishName": "Wall Ball",
+    "abbr": "WB",
+    "category": "기구",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/wall_ball.jpg",
+    "description": "메디신볼을 가슴에 안고 스쿼트로 앉았다 일어나는 힘으로 벽의 목표선(3m/2.7m)까지 던지는 동작.",
+    "points": ["스쿼트는 끝까지 앉기", "일어나는 힘으로 던지기", "공이 목표선에 닿아야 1개"],
+    "scaling": "공 무게를 낮추거나 목표선을 낮추기"
+  },
+  {
+    "id": 12,
+    "name": "더블언더",
+    "englishName": "Double-under",
+    "abbr": "DU",
+    "category": "유산소",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/double_under.jpg",
+    "description": "한 번 뛸 때 줄이 발밑을 두 번 지나가게 하는 줄넘기.",
+    "points": ["손목으로 줄을 돌리기", "몸은 곧게, 너무 높이 뛰지 않기"],
+    "scaling": "싱글언더를 2~3배 횟수로, 더블언더 시도 시간으로 대체"
+  },
+  {
+    "id": 13,
+    "name": "싯업",
+    "englishName": "Sit-up",
+    "abbr": "",
+    "category": "체조",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/sit_up.jpg",
+    "description": "누운 자세에서 상체를 일으켜 손이 발끝 쪽 바닥에 닿게 하는 복근 동작. 보통 허리 밑에 앱매트를 깐다.",
+    "points": ["누울 때 어깨가 바닥에 닿기", "올라와서 손이 발 앞 바닥을 터치해야 1개"],
+    "scaling": "횟수 줄이기, 발을 고정하고 하기"
+  },
+  {
+    "id": 14,
+    "name": "피스톨",
+    "englishName": "Pistol",
+    "abbr": "",
+    "category": "체조",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/pistol.jpg",
+    "description": "한 다리를 앞으로 뻗은 채 다른 한 다리로만 끝까지 앉았다 일어나는 한 다리 스쿼트.",
+    "points": ["뻗은 다리가 바닥에 닿지 않게", "엉덩이가 무릎보다 아래까지", "보통 좌우 번갈아"],
+    "scaling": "박스에 앉았다 일어나기, 기둥이나 링 잡고 하기, 에어 스쿼트로 대체"
+  },
+  {
+    "id": 15,
+    "name": "행 파워 클린",
+    "englishName": "Hang Power Clean",
+    "abbr": "HPC",
+    "category": "역도",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/hang_power_clean.jpg",
+    "description": "허벅지 높이(행)에서 시작해 바벨을 어깨로 받는 클린. 무릎을 깊게 굽히지 않고(파워) 받는다.",
+    "points": ["허벅지에서 엉덩이를 힘 있게 펴기", "팔꿈치를 빠르게 앞으로 돌려 받기"],
+    "scaling": "무게를 낮추거나 덤벨 행 파워 클린"
+  },
+  {
+    "id": 16,
+    "name": "푸시 저크",
+    "englishName": "Push Jerk",
+    "abbr": "PJ",
+    "category": "역도",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/push_jerk.jpg",
+    "description": "어깨의 바벨을 다리 반동으로 띄운 뒤 살짝 다시 앉으며 팔을 펴 머리 위에서 받는 동작.",
+    "points": ["무릎을 살짝 굽혔다가 강하게 펴기", "바 밑으로 다시 들어가며 받기", "일어선 뒤 머리 위에서 멈춰야 1개"],
+    "scaling": "무게를 낮추거나 푸시 프레스"
+  },
+  {
+    "id": 17,
+    "name": "로잉",
+    "englishName": "Row",
+    "abbr": "",
+    "category": "유산소",
+    "imgSrc": "https://raw.githubusercontent.com/Leeyoungr/wod-data/main/images/row.jpg",
+    "description": "로잉 머신에서 다리, 몸통, 팔 순서로 당기는 유산소 동작.",
+    "points": ["다리로 먼저 밀기", "팔은 마지막에 당기기", "돌아갈 때는 팔, 몸통, 다리 순서"],
+    "scaling": "거리 줄이기, 달리기나 바이크로 대체"
+  }
+]
